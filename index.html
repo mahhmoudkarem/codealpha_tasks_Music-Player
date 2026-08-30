@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="music-player">
+
+        <!-- Header -->
+        <div class="player-header">
+            <h1>Music Player</h1>
+            <span>Now Playing</span>
+        </div>
+
+
+        <!-- Album Cover -->
+        <div class="album-container">
+            <img
+                id="albumCover"
+                src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80"
+                alt="Album Cover"
+            >
+        </div>
+
+
+        <!-- Song Information -->
+        <div class="song-info">
+
+            <h2 id="songTitle">Summer Vibes</h2>
+
+            <p id="artistName">Unknown Artist</p>
+
+        </div>
+
+
+        <!-- Audio -->
+        <audio id="audio"></audio>
+
+
+        <!-- Progress -->
+        <div class="progress-container">
+
+            <span id="currentTime">0:00</span>
+
+            <input
+                type="range"
+                id="progressBar"
+                min="0"
+                max="100"
+                value="0"
+            >
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="previousBtn" class="control-btn">
+                ⏮
+            </button>
+
+            <button id="playBtn" class="play-btn">
+                ▶
+            </button>
+
+            <button id="nextBtn" class="control-btn">
+                ⏭
+            </button>
+
+        </div>
+
+
+        <!-- Volume -->
+        <div class="volume-section">
+
+            <span>🔊</span>
+
+            <input
+                type="range"
+                id="volumeControl"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.8"
+            >
+
+        </div>
+
+
+        <!-- Playlist -->
+        <div class="playlist">
+
+            <div class="playlist-header">
+                <h3>Playlist</h3>
+
+                <button id="autoplayBtn">
+                    Autoplay: OFF
+                </button>
+            </div>
+
+            <div id="playlistContainer"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
